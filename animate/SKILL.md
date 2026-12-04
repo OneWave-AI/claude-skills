@@ -34,9 +34,18 @@ Default to **Framer Motion** unless the request clearly needs something else.
 
 ### Step 3: Scaffold the Project
 
-1. Create a directory: `~/animations/[project-name]/`
-2. Run the scaffold script: `bash ~/.claude/skills/animate/scripts/scaffold.sh [project-name] [stack]`
-3. Copy template files from `~/.claude/skills/animate/assets/template-files/` into the project
+From the installed folder containing this SKILL.md, run the bundled starter with Node 22.12+ and npm available:
+
+```bash
+bash scripts/scaffold.sh product-demo framer
+cd ~/animations/product-demo
+npm install
+npm run check
+npm run build
+npm run dev
+```
+
+Choose a new lowercase project name and one of `framer`, `threejs`, `p5` or `css`. The scaffold copies the templates and creates a playable example. Set `ANIMATE_OUTPUT_ROOT` to an absolute directory to choose another destination. For example, try `/animate Create a three-scene demo of a client brief becoming an approved proposal.`
 
 ### Step 4: Generate Scene Components
 
@@ -71,7 +80,7 @@ Update `client/src/index.css` with the right colors:
 
 ### Step 7: Gemini 3.1 Pro Enhancement (Optional)
 
-If `GEMINI_API_KEY` environment variable is available:
+If the user requests Gemini creative direction and has configured a Gemini API key:
 
 1. Read `references/gemini-integration.md` for API details
 2. Send the user's description to Gemini 3.1 Pro asking for:
@@ -90,7 +99,7 @@ npm install
 npm run dev
 ```
 
-Tell the user the animation is running at `http://localhost:5173` and open it in the browser.
+Use the URL printed by Vite to preview the animation and verify that it advances through the scenes.
 
 ## Scene Transition Reference (Quick)
 
