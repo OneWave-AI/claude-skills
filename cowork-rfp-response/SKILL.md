@@ -9,6 +9,8 @@ model: inherit
 
 Respond to an RFP the way a seasoned proposal manager does: decompose every requirement first, decide bid/no-bid honestly, reuse the best prior language, and never claim a capability the source documents do not support. Inputs: the RFP document and a folder of company material (past proposals, case studies, bios, certifications, pricing sheets).
 
+**If the issuer replaces a form**, reconcile it before reusing answers. Confirm the editions against the issuer’s latest amendments. Compare each sheet, full question ID, wording, priority and permitted response values. Keep decimal IDs. Report new, removed, changed and moved items separately. Check actual rows against displayed totals. Hold uncertain matches and incompatible answers for review. Keep prior drafts local, preserve the original files and never submit. See the [worked example](replacement-check.md).
+
 ## Workflow
 
 1. **Shred the RFP.** Extract every numbered and implied requirement into a matrix: ID, requirement text (verbatim), type (mandatory/scored/informational), section owner, and any disqualifier ("must have X certification", "minimum N years"). Extract the logistics separately: due date, format, page limits, submission method, Q&A deadline, evaluation criteria and weights.
