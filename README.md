@@ -2,7 +2,7 @@
 
 Production-ready skills for Claude Code. Built and maintained by [OneWave AI](https://www.onewave-ai.com).
 
-**230 skills** across three pillars: **business** (sales, marketing, consulting, ops), **everyday life** (personal finance, travel, fitness, job hunting), and **coding** (engineering, design, AI agent architecture).
+**231 skills** across three pillars: **business** (sales, marketing, consulting, ops), **everyday life** (personal finance, travel, fitness, job hunting), and **coding** (engineering, design, AI agent architecture).
 
 Companion repo: **[Open Agent Stack](https://github.com/OneWave-AI/open-agent-stack)** -- 27 artifacts that need more than a single file. Highlights: **[vibe-stack](https://github.com/OneWave-AI/open-agent-stack/tree/main/plugins/vibe-stack)** (14 skills: idea to shipped app, with a real motion system and an AI-slop detector), **[sales-desk](https://github.com/OneWave-AI/open-agent-stack/tree/main/plugins/sales-desk)** (the rep's whole daily loop), and **[7 design-token themes](https://github.com/OneWave-AI/open-agent-stack/tree/main/design-styles)**. Skills here stay single-file and zero-dependency; anything with a manifest, a team, or a build step lives there.
 
@@ -307,6 +307,18 @@ Want a specialist? The separate [Gillby MCP repository](https://github.com/OneWa
 [Connect Gillby MCP](https://www.gillby.com/integrations#setup) · [Explore skills & agents](https://www.gillby.com/skills) · [Visit Gillby](https://www.gillby.com)
 
 Public tools need no API key; personal boats, saved places and trips require authorization. The published tools have their own open-source licenses. Gillby’s hosted service, proprietary intelligence and underlying provider data remain subject to their own terms.
+
+---
+
+## Health Vietnam MCP: Evidence-Based Clinical Reference
+
+[Health Vietnam](https://healthvietnam.com) provides 60 free browser-private clinical calculators (60/60 runnable via MCP), 52 evidence-based health quizzes across 28 specialties, localized Methodology Centers, 134,700+ Vietnam medical & BHYT facilities, and a zero-auth read-only Remote MCP server (`CC-BY-4.0`, Zero-PHI, educational reference only).
+
+| Skill | Description |
+|-------|-------------|
+| [`health-vietnam`](health-vietnam/SKILL.md) | Clinical calculation, lab interpretation, herb-drug safety, quiz methodology, and Vietnam medical directory workflow across 8 languages |
+
+Public MCP and API endpoints need no API key or sign-in; installing this skill provides guidance rather than an attached MCP connection. [Source repo & setup](https://github.com/healthvietnam/healthvietnam.com) · [llms.txt](https://healthvietnam.com/llms.txt) · [OpenAPI](https://healthvietnam.com/openapi.json)
 
 ---
 
